@@ -1,0 +1,30 @@
+/* wrapper utama */
+.app-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* header section */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+/* tombol kanan */
+.section-actions {
+    text-align: right;
+}
+
+/* card lebih clean */
+.card {
+    border-radius: 12px;
+}
+
+/* table center */
+.table th,
+.table td {
+    vertical-align: middle;
+}
